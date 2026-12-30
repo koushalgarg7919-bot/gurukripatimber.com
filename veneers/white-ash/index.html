@@ -88,7 +88,15 @@ footer{background:var(--espresso);color:#A8987F;padding:32px 0 100px;font-size:.
   .nav-links.nav-open{display:flex}
   .nav-links a{font-size:.95rem}
 }
-</style></head>
+</style><!-- Google Ads tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-707441577"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','AW-707441577');
+</script>
+</head>
 <body>
 <nav id="nav"><div class="wrap"><a href="/" class="logo">Guru Kripa <span>Timber</span></a><button class="nav-toggle" id="navToggle" aria-label="Menu">&#9776;</button><div class="nav-links" id="navLinks"><a href="/timber/">Timber</a><a href="/plywood/">Plywood</a><a href="/boards/">Boards</a><a href="/doors/">Doors</a><a href="/veneers/">Veneers</a><a href="/decoratives/">Decoratives</a><a href="/paints/">Paints</a><a href="/hardware/">Hardware</a><a href="/furniture/">Furniture</a><a href="/modular-kitchens/">Kitchens</a><a href="/about/">About</a></div><a class="wa-nav" href="https://wa.me/917696449897?text=Hi%2C%20I%20want%20to%20enquire%20about%20veneers" target="_blank" rel="noopener">WhatsApp Us</a></div></nav>
 <header class="hero"><div class="wrap">
@@ -130,5 +138,15 @@ footer{background:var(--espresso);color:#A8987F;padding:32px 0 100px;font-size:.
     btn.addEventListener('click',function(){ links.classList.toggle('nav-open'); });
   }
 })();
+</script>
+<!-- Counts WhatsApp and call taps for Google Ads -->
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest?e.target.closest('a[href]'):null;
+  if(!a||typeof gtag!=='function')return;
+  var h=a.getAttribute('href');
+  if(/^https?:\/\/(wa\.me|api\.whatsapp\.com)\//i.test(h))gtag('event','conversion',{send_to:'AW-707441577/p-NfCK7ym9gdEKnnqtEC',value:1.0,currency:'INR',transport_type:'beacon'});
+  else if(/^tel:/i.test(h))gtag('event','conversion',{send_to:'AW-707441577/lY_FCKz7nNgdEKnnqtEC',value:1.0,currency:'INR',transport_type:'beacon'});
+},true);
 </script>
 </body></html>
